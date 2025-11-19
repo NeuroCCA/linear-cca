@@ -1,0 +1,4 @@
+Loaders:
+  test_erf:
+    script_path: tests/functionality/test_erf_data.py
+    data_path: data/P1_ASSR_final.mat

@@ -1,0 +1,10 @@
+LICENCE
+README.md
+pyproject.toml
+src/pyecf/__init__.py
+src/pyecf/main.py
+src/pyecf.egg-info/PKG-INFO
+src/pyecf.egg-info/SOURCES.txt
+src/pyecf.egg-info/dependency_links.txt
+src/pyecf.egg-info/top_level.txt
+tests/test_typing.py
